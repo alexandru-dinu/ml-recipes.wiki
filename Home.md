@@ -62,7 +62,10 @@
     - must be easily readable without touching the actual data
 2. naming scheme for multiple variants of the same conceptual data (maybe an UUID?)
     - primarily avoids putting args in filename, e.g. `dataset_user_splits_2020-2021_neg_factor_4`
-4. (for sequential data): fragmented load, e.g. `load(obj + offset, obj + offset + size)`
+3. (for sequential data): fragmented load, e.g. `load(obj + offset, obj + offset + size)`
+4. have some sort of checkpoint (or similar) when processing and dumping large data
+    - the idea is to have a fallback for cases when something fails after a lot of processing
+    - can we abstract this?
 
 
 ## Serving
