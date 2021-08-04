@@ -1,4 +1,5 @@
 ## Libraries
+- [**ploomber**](https://github.com/ploomber/ploomber)
 - [PyTorch Lightning](https://www.pytorchlightning.ai/)
 - [thinc.ai](https://thinc.ai/)
 - [MLflow](https://mlflow.org/docs/latest/index.html)
